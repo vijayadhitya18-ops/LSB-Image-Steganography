@@ -1,0 +1,9 @@
+# Compiled program and object files
+steg
+steg.exe
+*.o
+*.out
+
+# Generated stego image and local demo message
+stego_img.bmp
+secret.txt
